@@ -18,8 +18,10 @@
 <br><p align="center"> All docs on Maggot/FFR: 
 
 <br><p align="center">[doc 1](https://docs.google.com/document/d/1Ubq6HyxtDeAL61xFY5KmYQt6UC6MJ8yxQHa-MpwJk8c/edit?usp=sharing) 𓈒 [doc 2](https://docs.google.com/document/d/1yHchbIL-U7M5PeQIXxzcTig4NM0xAOxbKvpp1a_-9Ns/edit?usp=drivesdk) 𓈒 [doc 3](https://docs.google.com/document/d/1F_ASedZxjqAmxFuUF4qZqUbHR8xfMBMdusrHk_dmixA/edit?usp=drivesdk) 𓈒 [doc 4](https://docs.google.com/document/d/1ZH1cZka3lz2_FI0xEDNzwIxOBbwU-81v2j2nvIb9wkk/edit?usp=sharing) 𓈒 [doc 5](https://docs.google.com/document/d/1lwi3l6MlrfqIIobDM9UQtIysC_9qWoLHEk-npNAk6qo/edit?usp=sharing) 𓈒 [doc 6](https://docs.google.com/document/d/1hbPU59Z7l1uijMK4FmM77pVJdzCb4hSraEpPtnn1aeQ/edit?usp=sharing)
-<br> Popfetti
-<br> Stalked me over being blocked, used alts to follow me around to the point i became uncomfortable, mocked someone for being agere, mocked me for being uncomfortable, fat phobic, racist.21:30[*] me wen i call ppl crackrs after evry inconvenience
+<br> Popfetti [popfetti bingo](https://bingobaker.com/#6b0caa4fc7142823)
+<br> Stalked me over being blocked, used alts to follow me around to the point i became uncomfortable, mocked someone for being agere, mocked me for being uncomfortable, fat phobic, racist.
+
+21:30[*] me wen i call ppl crackrs after evry inconvenience
 
 16:31[hi domo~~] UR MILK IS FLOUR
 
@@ -102,6 +104,7 @@
 20:32[shuri mcflurry] what parents~~
 
 [shuri mcflurry] whats ur big age coolkid~
+
 20:06[shuri mcflurry] finding domo = alt acc
 
 --> said this eariler 16:24[hi ispam ?'s 4 inconvenien ;-;] no alt my fren is tellin me were domo is
