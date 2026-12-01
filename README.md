@@ -21,6 +21,8 @@
 <br> Popfetti [popfetti bingo](https://bingobaker.com/#6b0caa4fc7142823)
 <br> Stalked me over being blocked, used alts to follow me around to the point i became uncomfortable, mocked someone for being agere, mocked me for being uncomfortable, fat phobic, racist.
 
+[03 . 🫧🍭 ; doin work w2i] i mite makeanother bingo on domo since of the recent callout abt her
+
 21:30[*] me wen i call ppl crackrs after evry inconvenience
 
 16:31[hi domo~~] UR MILK IS FLOUR
