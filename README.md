@@ -6,7 +6,7 @@
 <br><p align="center">[Pony Town Bakery Bingo](https://bingobaker.com#6b0a0c37f606b268)
 <table align="center"><th>
 <details><summary> <br>$\text{\small\it\color{#d41914}PLEASE READ}$</summary>  
-Hi, not only is Popfetti stalking me using alts, they are also telling my friends to kts??? I'm no longer having my socials attached to my github due to stress and worry over my safety and my friends. Popfetti is a fatphobic, transphobic, ableist pos stalker  who has not only made me and other uncomfortable, they have also MOCKED others for their coping mechanisms and sh, below are all the clips popfetti has said
+Hi, not only is Popfetti stalking me using alts, they are also telling my friends to harm themselves??? I'm no longer having my socials attached to my github due to stress and worry over my safety and my friends. Popfetti is a fatphobic, transphobic, ableist pos stalker  who has not only made me and other uncomfortable, they have also MOCKED others for their coping mechanisms and sh, below are all the clips popfetti has said
 
  10:34 PM[WR600/thejedihunter shld] Its trans xd
 
