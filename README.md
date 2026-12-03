@@ -1,25 +1,19 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=coal-irl&label=coals%20in%20stockings&labelColor=%23a63715&countColor=%23242424&style=plastic)](https://visitorbadge.io/status?path=coal-irl)
 <br><p align="center">![image](https://files.catbox.moe/t20cqh.png)
- <br><p align="center">[ata](https://coal.atabook.org/) 𓈒 [strawpage](https://bookhazard.straw.page/) 𓈒 [toyhouse](https://toyhou.se/bookhazard)
 <br><p align="center">[Pony Town Spawn Bingo](https://bingobaker.com/#6b08acee1137d848)
 <br><p align="center">[Pony Town Docks Bingo](https://bingobaker.com#6b0a0088bf67e385)
 <br><p align="center">[Pony Town Bakery Bingo](https://bingobaker.com#6b0a0c37f606b268)
 <table align="center"><th>
-<details><summary> <br>$\text{\small\it\color{#d41914}dni}$</summary>  
-<br> ship discourse
-<br> pedos + zoos
-<br> if you have beef with my friends
-<br> Codypupp/Pupycorn/Karin / Jill 
-<br>(pedo + asked their 15 year old friend if they were single while being 19+)
-<br> FrazzledFur (m4gg0tzz + pred)
-<br> kitdere (shipped epsiten x toodles)
-<br> cocopuffpuffs (racist + defended kit)
-<br> Dandyzworldyuri (nazi + weirdo)
-<br><p align="center"> All docs on Maggot/FFR: 
+<details><summary> <br>$\text{\small\it\color{#d41914}PLEASE READ}$</summary>  
+Hi, not only is Popfetti stalking me using alts, they are also telling my friends to kts??? I'm no longer having my socials attached to my github due to stress and worry over my safety and my friends. Popfetti is a fatphobic, transphobic, ableist pos stalker  who has not only made me and other uncomfortable, they have also MOCKED others for their coping mechanisms and sh, below are all the clips popfetti has said
 
-<br><p align="center">[doc 1](https://docs.google.com/document/d/1Ubq6HyxtDeAL61xFY5KmYQt6UC6MJ8yxQHa-MpwJk8c/edit?usp=sharing) 𓈒 [doc 2](https://docs.google.com/document/d/1yHchbIL-U7M5PeQIXxzcTig4NM0xAOxbKvpp1a_-9Ns/edit?usp=drivesdk) 𓈒 [doc 3](https://docs.google.com/document/d/1F_ASedZxjqAmxFuUF4qZqUbHR8xfMBMdusrHk_dmixA/edit?usp=drivesdk) 𓈒 [doc 4](https://docs.google.com/document/d/1ZH1cZka3lz2_FI0xEDNzwIxOBbwU-81v2j2nvIb9wkk/edit?usp=sharing) 𓈒 [doc 5](https://docs.google.com/document/d/1lwi3l6MlrfqIIobDM9UQtIysC_9qWoLHEk-npNAk6qo/edit?usp=sharing) 𓈒 [doc 6](https://docs.google.com/document/d/1hbPU59Z7l1uijMK4FmM77pVJdzCb4hSraEpPtnn1aeQ/edit?usp=sharing)
-<br> Popfetti [popfetti bingo](https://bingobaker.com/#6b0caa4fc7142823)
-<br> Stalked me over being blocked, used alts to follow me around to the point i became uncomfortable, mocked someone for being agere, mocked me for being uncomfortable, fat phobic, racist.
+ 10:34 PM[WR600/thejedihunter shld] Its trans xd
+
+10:45 PM [WR600/thejedihunter shld] Btw she used to harm herself but then goes and says its bad LOL
+
+10:44 PM [WR600/thejedihunter shld] Also tell them I hope tehy relapse XD
+
+<img width="508" height="343" alt="Screenshot_20261202-191222_Pony_Town" src="https://github.com/user-attachments/assets/97c1df7f-b24f-4899-89e5-5853c3aafa35" />
 
 [03 . 🫧🍭 ; doin work w2i] i mite makeanother bingo on domo since of the recent callout abt her
 
