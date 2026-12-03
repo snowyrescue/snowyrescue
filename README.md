@@ -1,5 +1,6 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=coal-irl&label=coals%20in%20stockings&labelColor=%23a63715&countColor=%23242424&style=plastic)](https://visitorbadge.io/status?path=coal-irl)
 <br><p align="center">![image](https://files.catbox.moe/t20cqh.png)
+<br><p align="center">you deadass mad over me spending my own money?? no wonder why yo ass dropped out LMAO
 <br><p align="center">[Pony Town Spawn Bingo](https://bingobaker.com/#6b08acee1137d848)
 <br><p align="center">[Pony Town Docks Bingo](https://bingobaker.com#6b0a0088bf67e385)
 <br><p align="center">[Pony Town Bakery Bingo](https://bingobaker.com#6b0a0c37f606b268)
