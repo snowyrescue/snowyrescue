@@ -5,7 +5,7 @@
    <div align="center">
 </details>
 <details>
-<summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/ad6b76b5bb77590470722198c46625a2/3e8f7b4a428fb6ed-11/s75x75_c1/354aa01c1155840a8fbb4d4d5ea5eb931bc431e8.gifv" width="20" alt="icon" />&nbsp;&nbsp;  byi </summary><br>
+<summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/41cdec9df6c4c1086dacf7a824dfdfba/143f9844278da428-fa/s75x75_c1/02c987909405b43c1cc1e8235d83b286a7c74fe4.webp" width="20" alt="icon" />&nbsp;&nbsp;  byi </summary><br>
 ${\textsf{\color{#f7f7f1} IWEC at all times, I have anger issues, autism, bpd, and depression}}$ 
 ${\textsf{\color{#f2bebc} I block freely}}$ 
 ${\textsf{\color{#f7f7f1} I'm kinda rude but nb gaf lmaoo}}$ 
@@ -15,7 +15,7 @@ ${\textsf{\color{#f7f7f1} Usually afk/offtab}}$
 </details>
  <div align="center">
 <details>
-<summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/2e1c5885588b914e4e6300d1b79cee21/7f3d4be7fc6cd9ab-34/s75x75_c1/3ccab3fef59761450e76a81225df3db1b87af591.gifv" width="20" alt="icon" />&nbsp;&nbsp;    "why do you kin a dog ew" </summary><br>
+<summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/c7d6758f94310025ff4c50bca7094082/143f9844278da428-0d/s75x75_c1/cb07e7b6208785505e12b84e253bdf357a0f7dfd.webp" width="20" alt="icon" />&nbsp;&nbsp;    "why do you kin a dog ew" </summary><br>
 ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
  ${\textsf{\color{#f5bebe} Ever since I was a kid, I did NOT like Christmas at all,}}$
   ${\textsf{\color{#f5bebe} I could tolerate it,but I just }}$
