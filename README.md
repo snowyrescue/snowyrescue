@@ -1,7 +1,7 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=coal-irl&label=coals%20in%20stockings&labelColor=%23a63715&countColor=%23242424&style=plastic)](https://visitorbadge.io/status?path=coal-irl)
 <br><p align="center">![image](https://64.media.tumblr.com/7b16e576c2f82ca3fa4729332e438a2c/0c612a4c71e38d77-8e/s540x810/265ed6eb65b3010550f25373837f85890196f2b3.pnj)
 <br><p align="center">[ata](https://coal.atabook.org/) 𓈒 [strawpage](https://bookhazard.straw.page/) 𓈒 [toyhouse](https://toyhou.se/bookhazard)
-<br><p align="center"> 　![image](https://64.media.tumblr.com/6a0e35ef4f0db0eb92ceb3a0a18cbf00/7f3d4be7fc6cd9ab-69/s75x75_c1/457ca93b9157ad0195e26dd4ed01d6109e8f0a15.gifv) ${\textsf{\color{#6a635a} COAL }}$ ${\textsf{\color{#e2c25f} / }}$ ${\textsf{\color{#f2bebc} DOMO }}$
+<br><p align="center"> 　![image](https://64.media.tumblr.com/11052f4d0dad799448f97ddc69669c51/713d7f996b99c4b1-53/s75x75_c1/df4f5291c26d0acbb0d2c0a9b95400dd8d1e6235.gifv) ${\textsf{\color{#6a635a} COAL }}$ ${\textsf{\color{#f7f7f1} / }}$ ${\textsf{\color{#f2bebc} DOMO }}$
    <div align="center">
 </details>
 <details>
