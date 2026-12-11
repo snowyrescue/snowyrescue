@@ -1,33 +1,33 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=coal-irl&label=coals%20in%20stockings&labelColor=%23a63715&countColor=%23242424&style=plastic)](https://visitorbadge.io/status?path=coal-irl)
-<br><p align="center">![image](https://64.media.tumblr.com/1a82bfc404ecea130c8859d242141b41/f4c9cd899ac35e8c-49/s400x600/0a42b24daac3f7e322306fa7c73c942c86070a55.pnj)
+<br><p align="center">![image](https://64.media.tumblr.com/7b16e576c2f82ca3fa4729332e438a2c/0c612a4c71e38d77-8e/s540x810/265ed6eb65b3010550f25373837f85890196f2b3.pnj)
 <br><p align="center">[ata](https://coal.atabook.org/) 𓈒 [strawpage](https://bookhazard.straw.page/) 𓈒 [toyhouse](https://toyhou.se/bookhazard)
-<br><p align="center"> 　![image](https://64.media.tumblr.com/6a0e35ef4f0db0eb92ceb3a0a18cbf00/7f3d4be7fc6cd9ab-69/s75x75_c1/457ca93b9157ad0195e26dd4ed01d6109e8f0a15.gifv) ${\textsf{\color{#777777} COAL }}$ ${\textsf{\color{#e2c25f} / }}$ ${\textsf{\color{#d41914} DOMO }}$
+<br><p align="center"> 　![image](https://64.media.tumblr.com/6a0e35ef4f0db0eb92ceb3a0a18cbf00/7f3d4be7fc6cd9ab-69/s75x75_c1/457ca93b9157ad0195e26dd4ed01d6109e8f0a15.gifv) ${\textsf{\color{#6a635a} COAL }}$ ${\textsf{\color{#e2c25f} / }}$ ${\textsf{\color{#f2bebc} DOMO }}$
    <div align="center">
 </details>
 <details>
 <summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/ad6b76b5bb77590470722198c46625a2/3e8f7b4a428fb6ed-11/s75x75_c1/354aa01c1155840a8fbb4d4d5ea5eb931bc431e8.gifv" width="20" alt="icon" />&nbsp;&nbsp;  byi </summary><br>
-${\textsf{\color{#e2c25f} IWEC at all times, I have anger issues, autism, bpd, and depression}}$ 
-${\textsf{\color{#d41914} I block freely}}$ 
-${\textsf{\color{#d41914} I'm kinda rude but nb gaf lmaoo}}$ 
+${\textsf{\color{#f7f7f1} IWEC at all times, I have anger issues, autism, bpd, and depression}}$ 
+${\textsf{\color{#e2c25f} I block freely}}$ 
+${\textsf{\color{#f7f7f1} I'm kinda rude but nb gaf lmaoo}}$ 
 ${\textsf{\color{#e2c25f} Don't copy/ inspo my skins please }}$
-${\textsf{\color{#d41914} Usually afk/offtab}}$
+${\textsf{\color{#f7f7f1} Usually afk/offtab}}$
   
 </details>
  <div align="center">
 <details>
 <summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/2e1c5885588b914e4e6300d1b79cee21/7f3d4be7fc6cd9ab-34/s75x75_c1/3ccab3fef59761450e76a81225df3db1b87af591.gifv" width="20" alt="icon" />&nbsp;&nbsp;    "why do you kin a dog ew" </summary><br>
-${\textsf{\color{#d41914} Okay, here's why I kin Coal ;}}$
- ${\textsf{\color{#e2c25f} Ever since I was a kid, I did NOT like Christmas at all,}}$
-  ${\textsf{\color{#e2c25f} I could tolerate it,but I just }}$
-  ${\textsf{\color{#e2c25f} found it annoying in general.}}$
-   ${\textsf{\color{#e2c25f} Christmas was the one holiday where I saw my family members overwork }}$
-   ${\textsf{\color{#e2c25f} themselves just for forgetting to buy gifts}}$
-   ${\textsf{\color{#e2c25f} for people, }}$
-   ${\textsf{\color{#e2c25f} Christmas is just an excuse to stress }}$
-    ${\textsf{\color{#e2c25f} people out just to buy gifts that nobody will even open or use in their life. }}$
-   ${\textsf{\color{#d41914} Christmas isn't even that exciting anyways lmao.}}$
+${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
+ ${\textsf{\color{#f5bebe} Ever since I was a kid, I did NOT like Christmas at all,}}$
+  ${\textsf{\color{#f5bebe} I could tolerate it,but I just }}$
+  ${\textsf{\color{#f5bebe} found it annoying in general.}}$
+   ${\textsf{\color{#f5bebe} Christmas was the one holiday where I saw my family members overwork }}$
+   ${\textsf{\color{#f5bebe} themselves just for forgetting to buy gifts}}$
+   ${\textsf{\color{#f5bebe} for people, }}$
+   ${\textsf{\color{#f5bebe} Christmas is just an excuse to stress }}$
+    ${\textsf{\color{#f5bebe} people out just to buy gifts that nobody will even open or use in their life. }}$
+   ${\textsf{\color{#f5bebe} Christmas isn't even that exciting anyways lmao.}}$
       
-   ${\textsf{\color{#777777} Plus she's literally me lmao}}$
+   ${\textsf{\color{#6a635a} Plus she's literally me lmao}}$
 </details>
 
 </details>
