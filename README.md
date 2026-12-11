@@ -2,7 +2,6 @@
 <br><p align="center">![image](https://64.media.tumblr.com/1a82bfc404ecea130c8859d242141b41/f4c9cd899ac35e8c-49/s400x600/0a42b24daac3f7e322306fa7c73c942c86070a55.pnj)
 <br><p align="center">[ata](https://coal.atabook.org/) 𓈒 [strawpage](https://bookhazard.straw.page/) 𓈒 [toyhouse](https://toyhou.se/bookhazard)
 <br><p align="center"> 　![image](https://64.media.tumblr.com/6a0e35ef4f0db0eb92ceb3a0a18cbf00/7f3d4be7fc6cd9ab-69/s75x75_c1/457ca93b9157ad0195e26dd4ed01d6109e8f0a15.gifv) ${\textsf{\color{#777777} COAL }}$ ${\textsf{\color{#e2c25f} / }}$ ${\textsf{\color{#d41914} DOMO }}$
-<br><p align="center"> ${\textsf{\color{#d41914}Coal Kin}}$![image](https://64.media.tumblr.com/ea8cc8ce6d9de0706d29cdefa7e5245b/3e8f7b4a428fb6ed-25/s75x75_c1/41d5f94e161ee4c40cf5438090046d6b818ec410.gifv)
    <div align="center">
 </details>
 <details>
