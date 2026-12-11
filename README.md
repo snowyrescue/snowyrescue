@@ -53,7 +53,7 @@ ${\textsf{\color{#d41914} Okay, here's why I kin Coal ;}}$
 <br> FrazzledFur (m4gg0tzz + pred)
 <br> kitdere (shipped epsiten x toodles)
 <br> cocopuffpuffs (racist + defended kit)
-<br> Dandyzworldyuri(nazi + weirdo)[doc](
+<br> Dandyzworldyuri(nazi + weirdo)
 <br> Popfetti 
 <br><p align="center"> All docs on Maggot/FFR: 
 
