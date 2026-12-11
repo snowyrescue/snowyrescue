@@ -8,7 +8,7 @@
 </details>
 <details>
 <summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/ad6b76b5bb77590470722198c46625a2/3e8f7b4a428fb6ed-11/s75x75_c1/354aa01c1155840a8fbb4d4d5ea5eb931bc431e8.gifv" width="20" alt="icon" />&nbsp;&nbsp;  byi </summary><br>
-${\textsf{\color{#e2c25f} IWEC at all times, i have anger issues, autism, bpd, and depression}}$ 
+${\textsf{\color{#e2c25f} IWEC at all times, I have anger issues, autism, bpd, and depression}}$ 
 ${\textsf{\color{#d41914} I block freely}}$ 
 ${\textsf{\color{#d41914} I like to spam question marks lmao }}$ 
 ${\textsf{\color{#e2c25f} Don't copy/ inspo my skins please }}$
