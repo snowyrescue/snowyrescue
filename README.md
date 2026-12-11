@@ -3,7 +3,7 @@
 <br><p align="center">![image](https://files.catbox.moe/t20cqh.png)
 <br><p align="center">[ata](https://coal.atabook.org/) 𓈒 [strawpage](https://bookhazard.straw.page/) 𓈒 [toyhouse](https://toyhou.se/bookhazard)
 <br><p align="center"> 　![image](https://64.media.tumblr.com/6a0e35ef4f0db0eb92ceb3a0a18cbf00/7f3d4be7fc6cd9ab-69/s75x75_c1/457ca93b9157ad0195e26dd4ed01d6109e8f0a15.gifv) ${\textsf{\color{#777777} COAL }}$ ${\textsf{\color{#e2c25f} / }}$ ${\textsf{\color{#d41914} DOMO }}$
-<br><p align="center"> ${\textsf{\color{#d41914}Coal Kin <3}} 　$![image](https://64.media.tumblr.com/ea8cc8ce6d9de0706d29cdefa7e5245b/3e8f7b4a428fb6ed-25/s75x75_c1/41d5f94e161ee4c40cf5438090046d6b818ec410.gifv)
+<br><p align="center"> ${\textsf{\color{#d41914}Coal Kin}}$![image](https://64.media.tumblr.com/ea8cc8ce6d9de0706d29cdefa7e5245b/3e8f7b4a428fb6ed-25/s75x75_c1/41d5f94e161ee4c40cf5438090046d6b818ec410.gifv)
    <div align="center">
 </details>
 <details>
@@ -30,19 +30,6 @@ ${\textsf{\color{#d41914} Okay, here's why I kin Coal ;}}$
    ${\textsf{\color{#d41914} Christmas isn't even that exciting anyways lmao.}}$
       
    ${\textsf{\color{#777777} Plus she's literally me lmao}}$
-</details>
-
-
-<div align="center">
-</details>
-<details>
-<summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/3508d1418d84d13dc609804d9d646703/3e8f7b4a428fb6ed-3c/s75x75_c1/129249e0ce3116fa8ae050e08da7d8f2118b156f.gifv" width="20" alt="icon" />&nbsp;&nbsp; stamps </summary><br>
-
-   <br><p align="center"> ![image](https://64.media.tumblr.com/d9e5b0553e9076336f86d9b1b7c71771/51ada2cb96a79e39-0c/s100x200/103a330146657ddfd1c247291d941a3be037e8a9.pnj) ![image](https://64.media.tumblr.com/6973d45042c476650a630108588878ec/51ada2cb96a79e39-86/s100x200/ac6cdc1dfe4e0cb338c2f4e8cc63fc4f8ca7274f.pnj) ![image](https://64.media.tumblr.com/e29047768bd7cc5baa6aed698d0dac9e/51ada2cb96a79e39-ec/s100x200/6864fc9dccbe359b1b35847cfedb5f366931a4b3.pnj) 
-   ![image](https://64.media.tumblr.com/3d2127349d998db8efa5d7430ae21da6/55e2c8658203e626-c0/s250x400/adeedf8cd734f2fd0cbe389fe4026eeb7f2c83de.gifv)
-  <br><p align="center"> ![image](https://64.media.tumblr.com/ad95afcb7d11d071c011dc0a5198e18d/55e2c8658203e626-71/s250x400/e176beff8ba9a9e1c2e71a23fe006e61c6707795.gifv)
-   ![image](https://64.media.tumblr.com/dc15ea25138f2ebc2b31aa59834d4574/55e2c8658203e626-7b/s250x400/cf5c96a5cf3b83a1fd615bddf57f688126f9e2a9.gifv) ![image](https://64.media.tumblr.com/01e499688e47a605627aadc18a21cdbc/8cae534c70692823-b6/s100x200/e81c17ec7f146ae56e934863af83f3319b15f220.gifv) ![image](https://64.media.tumblr.com/2e8710acf3523ae9fa205b742276d6ce/9e7dc4019a59bb99-c6/s100x200/00b1554bfb38a64c15824a491e1280105ae710a1.pnj) 
-   <br><p align="center"> ![image](https://64.media.tumblr.com/73cb2c35ee38892c3aa7614693d66740/8d211a61eb8550e9-bb/s250x400/b69948fbae4124d3a166369622298b0ba4e1a2e9.gifv)   
 </details>
 
 </details>
