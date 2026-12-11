@@ -1,4 +1,4 @@
-<img align="left" src="https://64.media.tumblr.com/e101a1d6a7e3bd86487471ed1589f2f4/7fee562cdd505b58-0e/s1280x1920/29bb340ab3b099835f53a18fff001f49b6b861a0.jpg" width="20%" > <img align="right" src="https://64.media.tumblr.com/e101a1d6a7e3bd86487471ed1589f2f4/7fee562cdd505b58-0e/s1280x1920/29bb340ab3b099835f53a18fff001f49b6b861a0.jpg" width="20%" >
+<img align="left" src="https://64.media.tumblr.com/953244f836960a1c545dfcb8f25b92ee/3018f23c05cfe166-7d/s1280x1920/4490a10d832d3494d8d0f2f484f923299018cfa8.jpg" width="20%" > <img align="right" src="https://64.media.tumblr.com/953244f836960a1c545dfcb8f25b92ee/3018f23c05cfe166-7d/s1280x1920/4490a10d832d3494d8d0f2f484f923299018cfa8.jpg" width="20%" >
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=coal-irl&label=coals%20in%20stockings&labelColor=%23a63715&countColor=%23242424&style=plastic)](https://visitorbadge.io/status?path=coal-irl)
 <br><p align="center">![image](https://files.catbox.moe/t20cqh.png)
 <br><p align="center">[ata](https://coal.atabook.org/) 𓈒 [strawpage](https://bookhazard.straw.page/) 𓈒 [toyhouse](https://toyhou.se/bookhazard)
