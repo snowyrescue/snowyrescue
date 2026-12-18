@@ -38,7 +38,7 @@ ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
 <details>
 <summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/3adbf63820be4ed78a6a33c926910b60/9de51f74296d3c5e-44/s75x75_c1/553833df4d98a580744701c37fb25a1269b73255.gifv" width="20" alt="icon" />&nbsp;&nbsp; awards </summary><br>
 
-   <br><p align="center"> ![image](https://64.media.tumblr.com/97ff285601a4237c83ffef1b71ec6542/c77fd2f4f26c6fd6-bd/s250x400/2ca3f0094eddb21917762de561b3811fa7e63394.pnj) ![image](https://files.catbox.moe/ecm5e3.png) ![image](https://files.catbox.moe/e0f9op.png) ![image](https://64.media.tumblr.com/6022c84cd3d975231c3fa8c547b11879/c77fd2f4f26c6fd6-6a/s250x400/550f59fa6ce550d3312062895c03dd62927ed11a.pnj) ![image](https://64.media.tumblr.com/191a58c66412d7931604a7969f771117/c77fd2f4f26c6fd6-73/s400x600/95d94ff19b8760dd62e028049c94d293aaa43ba1.pnj) ![image](https://64.media.tumblr.com/3ecd96730e66aa9309803045ba6be4f1/c77fd2f4f26c6fd6-e9/s400x600/7626e588405ef9219e344cf29103fec5d7fcfa26.pnj)
+   <br><p align="center"> ![image](https://64.media.tumblr.com/97ff285601a4237c83ffef1b71ec6542/c77fd2f4f26c6fd6-bd/s250x400/2ca3f0094eddb21917762de561b3811fa7e63394.pnj) ![image](https://files.catbox.moe/ecm5e3.png) ![image](https://files.catbox.moe/e0f9op.png) ![image](https://64.media.tumblr.com/6022c84cd3d975231c3fa8c547b11879/c77fd2f4f26c6fd6-6a/s250x400/550f59fa6ce550d3312062895c03dd62927ed11a.pnj) ![image](https://64.media.tumblr.com/191a58c66412d7931604a7969f771117/c77fd2f4f26c6fd6-73/s400x600/95d94ff19b8760dd62e028049c94d293aaa43ba1.pnj) ![image](https://64.media.tumblr.com/3ecd96730e66aa9309803045ba6be4f1/c77fd2f4f26c6fd6-e9/s400x600/7626e588405ef9219e344cf29103fec5d7fcfa26.pnj) ![image](https://files.catbox.moe/zkn4wy.png)
 </details>
 
 
