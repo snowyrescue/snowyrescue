@@ -9,7 +9,7 @@
 <summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/41cdec9df6c4c1086dacf7a824dfdfba/143f9844278da428-fa/s75x75_c1/02c987909405b43c1cc1e8235d83b286a7c74fe4.webp" width="20" alt="icon" />&nbsp;&nbsp;  byi </summary><br>
 ${\textsf{\color{#f7f7f1} IWEC sometimes, I have anger issues, autism, bpd, and depression}}$ 
 ${\textsf{\color{#f2bebc} I block freely}}$ 
-${\textsf{\color{#f7f7f1} I block people I don't fw + I block freely}}$ 
+${\textsf{\color{#f7f7f1} I like to draw}}$ 
 ${\textsf{\color{#f2bebc} Don't copy/ inspo my skins please }}$
 ${\textsf{\color{#f7f7f1} Usually afk/offtab}}$
   
