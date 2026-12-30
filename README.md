@@ -7,9 +7,9 @@
 </details>
 <details>
 <summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/41cdec9df6c4c1086dacf7a824dfdfba/143f9844278da428-fa/s75x75_c1/02c987909405b43c1cc1e8235d83b286a7c74fe4.webp" width="20" alt="icon" />&nbsp;&nbsp;  byi </summary><br>
-${\textsf{\color{#f7f7f1} IWEC at all times, I have anger issues, autism, bpd, and depression}}$ 
+${\textsf{\color{#f7f7f1} IWEC sometimes, I have anger issues, autism, bpd, and depression}}$ 
 ${\textsf{\color{#f2bebc} I block freely}}$ 
-${\textsf{\color{#f7f7f1} I'm kinda rude on pt yeah}}$ 
+${\textsf{\color{#f7f7f1} I block people I don't fw + I block freely}}$ 
 ${\textsf{\color{#f2bebc} Don't copy/ inspo my skins please }}$
 ${\textsf{\color{#f7f7f1} Usually afk/offtab}}$
   
@@ -42,19 +42,3 @@ ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
 </details>
 
 
-<table align="center"><th>
-<details><summary> <br>$\text{\small\it\color{#d41914}dni}$</summary>  
-<br> ship discourse
-<br> pedos + zoos
-<br> if you have beef with my friends
-<br> Codypupp/Pupycorn/Karin / Jill 
-<br>(pedo + asked their 15 year old friend if they were single while being 19+)
-<br> FrazzledFur (m4gg0tzz + pred)
-<br> kitdere (shipped epsiten x toodles)
-<br> cocopuffpuffs (racist + defended kit)
-<br> Dandyzworldyuri(nazi + weirdo)
-<br> Popfetti 
-   
-<br><p align="center">[Pony Town Spawn Bingo](https://bingobaker.com/#6b08acee1137d848)
-<br><p align="center">[Pony Town Docks Bingo](https://bingobaker.com#6b0a0088bf67e385)
-<br><p align="center">[Pony Town Bakery Bingo](https://bingobaker.com#6b0a0c37f606b268)
