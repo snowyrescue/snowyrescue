@@ -9,7 +9,7 @@
 <summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/41cdec9df6c4c1086dacf7a824dfdfba/143f9844278da428-fa/s75x75_c1/02c987909405b43c1cc1e8235d83b286a7c74fe4.webp" width="20" alt="icon" />&nbsp;&nbsp;  byi </summary><br>
 ${\textsf{\color{#f7f7f1} IWEC at all times, I have anger issues, autism, bpd, and depression}}$ 
 ${\textsf{\color{#f2bebc} I block freely}}$ 
-${\textsf{\color{#f7f7f1} I'm kinda rude but nb gaf lmaoo}}$ 
+${\textsf{\color{#f7f7f1} I'm kinda rude on pt yeah}}$ 
 ${\textsf{\color{#f2bebc} Don't copy/ inspo my skins please }}$
 ${\textsf{\color{#f7f7f1} Usually afk/offtab}}$
   
@@ -54,10 +54,7 @@ ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
 <br> cocopuffpuffs (racist + defended kit)
 <br> Dandyzworldyuri(nazi + weirdo)
 <br> Popfetti 
-<br><p align="center"> All docs on Maggot/FFR: 
-
-<br><p align="center">[doc 1](https://docs.google.com/document/d/1Ubq6HyxtDeAL61xFY5KmYQt6UC6MJ8yxQHa-MpwJk8c/edit?usp=sharing) 𓈒 [doc 2](https://docs.google.com/document/d/1yHchbIL-U7M5PeQIXxzcTig4NM0xAOxbKvpp1a_-9Ns/edit?usp=drivesdk) 𓈒 [doc 3](https://docs.google.com/document/d/1F_ASedZxjqAmxFuUF4qZqUbHR8xfMBMdusrHk_dmixA/edit?usp=drivesdk) 𓈒 [doc 4](https://docs.google.com/document/d/1ZH1cZka3lz2_FI0xEDNzwIxOBbwU-81v2j2nvIb9wkk/edit?usp=sharing) 𓈒 [doc 5](https://docs.google.com/document/d/1lwi3l6MlrfqIIobDM9UQtIysC_9qWoLHEk-npNAk6qo/edit?usp=sharing) 𓈒 [doc 6](https://docs.google.com/document/d/1hbPU59Z7l1uijMK4FmM77pVJdzCb4hSraEpPtnn1aeQ/edit?usp=sharing)
-[doc on dandyzworldyuri](https://docs.google.com/document/d/14y_cRGyx03-FZSVjaOjqeFbEE287QUH4I_nqiUdoVSk/edit?usp=sharing)
+   
 <br><p align="center">[Pony Town Spawn Bingo](https://bingobaker.com/#6b08acee1137d848)
 <br><p align="center">[Pony Town Docks Bingo](https://bingobaker.com#6b0a0088bf67e385)
 <br><p align="center">[Pony Town Bakery Bingo](https://bingobaker.com#6b0a0c37f606b268)
