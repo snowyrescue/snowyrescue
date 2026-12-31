@@ -44,7 +44,7 @@ ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
 </details>
 <table align="center"><th>
 <details><summary> <br>$\text{\small\it\color{#d41914}READ}$</summary>  
-<br> Dandyzworldyuri is a nazi weirdo  who sent death threats for being called out, please read the doc below
+<br> Dandyzworldyuri is a  weirdo who sent death threats for being called out, please read the doc below. please DNI if you associate with that freak
 
 <br><p align="center">[doc on dandyzworldyuri](https://docs.google.com/document/d/14y_cRGyx03-FZSVjaOjqeFbEE287QUH4I_nqiUdoVSk/edit?usp=sharing)
    </details>
