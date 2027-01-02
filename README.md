@@ -42,4 +42,5 @@ ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
 </details>
 
 <br><p align="center">![image](https://files.catbox.moe/g1zn5e.png)
-You cant make this shit up bru why are we stalking my ocs from pinterest to make them as GIFT skins??
+You cant make this shit up bru why are we talking my ocs from pinterest to make them as GIFT skins?? 
+
