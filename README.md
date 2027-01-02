@@ -41,10 +41,5 @@ ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
    <br><p align="center"> ![image](https://64.media.tumblr.com/97ff285601a4237c83ffef1b71ec6542/c77fd2f4f26c6fd6-bd/s250x400/2ca3f0094eddb21917762de561b3811fa7e63394.pnj) ![image](https://files.catbox.moe/ecm5e3.png) ![image](https://files.catbox.moe/e0f9op.png) ![image](https://64.media.tumblr.com/6022c84cd3d975231c3fa8c547b11879/c77fd2f4f26c6fd6-6a/s250x400/550f59fa6ce550d3312062895c03dd62927ed11a.pnj) ![image](https://64.media.tumblr.com/191a58c66412d7931604a7969f771117/c77fd2f4f26c6fd6-73/s400x600/95d94ff19b8760dd62e028049c94d293aaa43ba1.pnj) ![image](https://64.media.tumblr.com/3ecd96730e66aa9309803045ba6be4f1/c77fd2f4f26c6fd6-e9/s400x600/7626e588405ef9219e344cf29103fec5d7fcfa26.pnj) ![image](https://files.catbox.moe/zkn4wy.png)
 </details>
 
-</details>
-<table align="center"><th>
-<details><summary> <br>$\text{\small\it\color{#d41914}READ}$</summary>  
-<br> Dandyzworldyuri is a  weirdo who sent death threats for being called out, please read the doc below. please DNI if you associate with that freak
-
-<br><p align="center">[doc on dandyzworldyuri](https://docs.google.com/document/d/14y_cRGyx03-FZSVjaOjqeFbEE287QUH4I_nqiUdoVSk/edit?usp=sharing)
-   </details>
+<br><p align="center">![image](https://files.catbox.moe/g1zn5e.png)
+You cant make this shit up bru why are we stalking my ocs from pinterest to make them as GIFT skins??
